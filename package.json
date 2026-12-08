@@ -32,22 +32,22 @@
   "dependencies": {
     "@actions/core": "^1.11.1",
     "@google-github-actions/actions-utils": "^1.0.1",
+    "axios": "^1.21.1",
     "google-auth-library": "^10.3.0",
-    "yaml": "^2.8.1",
-    "axios": "^1.21.1"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@eslint/js": "^9.34.0",
     "@types/node": "^24.3.0",
-    "@typescript-eslint/parser": "^8.42.0",
-    "@vercel/ncc": "^0.38.3",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vercel/ncc": "^0.45.0",
+    "eslint": "^9.34.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.4",
-    "eslint": "^9.34.0",
     "prettier": "^3.6.2",
     "ts-node": "^10.9.2",
-    "typescript-eslint": "^8.42.0",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.74.0"
   },
   "homepage": "https://github.com/step-security/get-gke-credentials#readme",
   "bugs": {
