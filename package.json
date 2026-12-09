@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.34.0",
-    "@types/node": "^24.3.0",
+    "@types/node": "^26.6.11",
     "@typescript-eslint/parser": "^8.74.0",
     "@vercel/ncc": "^0.45.0",
     "eslint": "^9.34.0",
